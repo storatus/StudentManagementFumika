@@ -1,0 +1,62 @@
+/* === ICON STYLE === */
+.iconStyle {
+  color: #ada8a4ff !important;
+}
+
+/* === HOVER BACKGROUND FIX === */
+.dropdown-item:hover {
+  background-color: #e8eaebff  !important; 
+  /* color: white !important;          make text visible */
+}
+
+
+
+/* === DROPDOWN POSITION === */
+.user-dropdown .dropdown-menu {
+  position: absolute !important;
+  top: 100%;
+  right: 0;
+  left: auto;
+  min-width: 200px;
+  z-index: 1080;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Remove background on the toggle itself */
+.user-dropdown .dropdown-toggle {
+  background-color: transparent !important;
+  border: none !important;
+}
+
+/* Hover on the toggle (avatar + username) */
+.user-dropdown .dropdown-toggle:hover {
+  background-color: transparent !important;
+}
+
+/* === NAV ICONS === */
+.nav-link {
+  background-color: transparent !important;
+  color: #c7c9d3ff !important;
+}
+
+.nav-link:hover {
+  color: #a5a8b0ff !important;
+  background-color: transparent !important;
+}
+
+/* === DROPDOWN OPEN ANIMATION === */
+.user-dropdown .dropdown-menu {
+  display: block;
+  opacity: 0;
+  transform: scale(0.9);
+  transform-origin: top right;
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.user-dropdown.show .dropdown-menu {
+  opacity: 1;
+  transform: scale(1);
+  pointer-events: auto;
+}
